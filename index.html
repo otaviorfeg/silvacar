@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silva Car | Oficina Mecânica</title>
+    <meta
+      name="description"
+      content="Oficina especializada em manutenção, revisão e diagnóstico para seu carro. Agende agora mesmo."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+</head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a href="#top" class="logo">Silva<span>Car</span></a>
+        <div class="nav-links">
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#agendar">Agendar</a>
+        </div>
+      </nav>
+
+      <section class="hero-content container" id="top">
+        <div>
+          <p class="eyebrow">Oficina confiável e rápida</p>
+          <h1>Seu carro bem cuidado, sem dor de cabeça.</h1>
+          <p class="hero-text">
+            Revisões, manutenção preventiva, mecânica geral e diagnóstico completo com atendimento ágil.
+          </p>
+          <a href="#agendar" class="btn btn-primary">Agendar atendimento</a>
+        </div>
+        <div class="hero-card">
+          <h3>Atendimento em até 24h</h3>
+          <ul>
+            <li>✓ Diagnóstico completo</li>
+            <li>✓ Peças e serviços com garantia</li>
+            <li>✓ Comunicação clara com o cliente</li>
+          </ul>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section container" id="servicos">
+        <div class="section-title">
+          <p class="eyebrow">Nossos serviços</p>
+          <h2>Tudo o que sua manutenção precisa</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Manutenção preventiva</h3>
+            <p>Troca de óleo, filtros, freios e checagem geral para manter seu carro em dia.</p>
+          </article>
+          <article class="card">
+            <h3>Diagnóstico eletrônico</h3>
+            <p>Leitura de erros, testes e identificação rápida de falhas no veículo.</p>
+          </article>
+          <article class="card">
+            <h3>Revisão completa</h3>
+            <p>Serviços completos para deixar o carro seguro, econômico e pronto para rodar.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="sobre">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">Por que escolher a Silva Car</p>
+            <h2>Atendimento profissional com foco em confiança</h2>
+            <p>
+              A Silva Car é uma oficina dedicada a oferecer soluções simples, honestas e eficientes para
+              clientes que querem tranquilidade no dia a dia.
+            </p>
+          </div>
+          <div class="info-box">
+            <h3>Horário de funcionamento</h3>
+            <p>Segunda a Sexta: 08h às 18h</p>
+            <p>Sábado: 08h às 13h</p>
+            <p>Telefone: (11) 99999-0000</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="agendar">
+        <div class="section-title">
+          <p class="eyebrow">Agende agora</p>
+          <h2>Marque um horário com a nossa equipe</h2>
+        </div>
+
+        <div class="booking-grid">
+          <form id="booking-form" class="form-card">
+            <label>
+              Nome
+              <input type="text" id="name" required />
+            </label>
+            <label>
+              Telefone
+              <input type="tel" id="phone" required />
+            </label>
+            <label>
+              Veículo
+              <input type="text" id="vehicle" placeholder="Ex.: Corolla 2020" required />
+            </label>
+            <label>
+              Serviço
+              <select id="service" required>
+                <option value="">Selecione</option>
+                <option>Revisão</option>
+                <option>Manutenção preventiva</option>
+                <option>Diagnóstico eletrônico</option>
+                <option>Freios</option>
+              </select>
+            </label>
+            <label>
+              Data desejada
+              <input type="date" id="date" required />
+            </label>
+            <label>
+              Observações
+              <textarea id="notes" rows="4" placeholder="Descreva o problema ou uma preferência"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Confirmar agendamento</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+          </form>
+
+          <aside class="appointments-card">
+            <h3>Agendamentos recebidos</h3>
+            <p class="muted">Os clientes cadastrados aparecem aqui automaticamente.</p>
+            <ul id="appointments-list"></ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2026 Silva Car. Todos os direitos reservados.</p>
+        <a href="#top">Voltar ao topo</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
